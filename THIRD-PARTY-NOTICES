@@ -1,0 +1,46 @@
+Third-party notices
+
+The Python packages this engine installs (requirements.lock.txt, exact versions with hashes). Licences as declared in each
+package's metadata at that version. Each package keeps its own copyright and licence; the full texts ship inside each
+package's distribution.
+
+Package                Version        Licence
+annotated-types        0.8.0          MIT
+anyio                  4.14.2         MIT
+backtesting            0.3.3          AGPL-3.0 (classifier: AGPLv3 or later)
+bokeh                  3.9.2          BSD-3-Clause
+click                  8.4.2          BSD-3-Clause
+contourpy              1.3.3          BSD-3-Clause
+fastapi                0.115.6        MIT
+h11                    0.16.0         MIT
+httptools              0.8.0          MIT
+idna                   3.18           BSD-3-Clause
+jinja2                 3.1.6          BSD-3-Clause
+markupsafe             3.0.3          BSD-3-Clause
+narwhals               2.24.0         MIT
+numpy                  2.1.3          BSD-3-Clause (bundled components carry their own licences; see the package's LICENSE.txt)
+packaging              26.2           Apache-2.0 OR BSD-2-Clause
+pandas                 2.2.3          BSD-3-Clause
+pillow                 12.3.0         MIT-CMU
+pydantic               2.13.3         MIT
+pydantic-core          2.46.3         MIT
+python-dateutil        2.9.0.post0    Apache-2.0 AND BSD-3-Clause (dual)
+python-dotenv          1.2.2          BSD-3-Clause
+pytz                   2026.3.post1   MIT
+pyyaml                 6.0.3          MIT
+restrictedpython       8.1            ZPL-2.1
+six                    1.17.0         MIT
+starlette              0.41.3         BSD-3-Clause
+ta                     0.11.0         MIT
+tornado                6.5.7          Apache-2.0
+typing-extensions      4.16.0         PSF-2.0
+typing-inspection      0.4.2          MIT
+tzdata                 2026.3         Apache-2.0
+uvicorn                0.32.1         BSD-3-Clause
+uvloop                 0.22.1         MIT OR Apache-2.0
+watchfiles             1.2.0          MIT
+websockets             16.1.1         BSD-3-Clause
+xyzservices            2026.3.0       BSD-3-Clause
+
+Also in the image, from their own distributions under their own licences: the python:3.12-slim base image (pinned by digest
+in the Dockerfile) and the Debian packages libgomp1 and ca-certificates.

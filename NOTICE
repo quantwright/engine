@@ -1,0 +1,24 @@
+QuantWright backtest engine
+Copyright (C) 2026 QuantWright
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+It is distributed WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+PURPOSE. See the GNU Affero General Public License in LICENSE for more details.
+
+What it is: an HTTP service that runs a trader's backtesting.py strategy class on price bars sent to it, inside a restricted
+Python sandbox, and returns the trades and statistics. It is the engine behind QuantWright's backtests.
+
+It uses and modifies backtesting.py:
+
+  backtesting.py 0.3.3, by Zach Lûster (kernc) and contributors
+  Licensed under the GNU Affero General Public License v3 (AGPL-3.0)
+  https://github.com/kernc/backtesting.py
+
+backtesting.py is installed unmodified from PyPI at the pinned version, and this program changes its behaviour at run time:
+server.py imports its private internals (backtesting._stats.compute_stats, backtesting.backtesting._Indicator) and replaces
+methods of its broker on each run (_Broker.new_order, _process_orders, _open_trade, _close_trade) to change how orders are
+admitted and filled and to record the orders that do not fill. This program is therefore offered as a whole under the AGPL.
+
+Other dependencies: every Python package the engine installs, with its version and licence, is listed in THIRD-PARTY-NOTICES.
+Each keeps its own copyright and licence.
